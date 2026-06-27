@@ -2,7 +2,7 @@
 
 Uphold mac on macOS — toolkit for anything‑to‑anything trading, multi‑asset wallets, and scheduled & recurring trades with native integrations for cre
 
-[![Download Uphold mac](https://img.shields.io/badge/Download-Uphold_mac-blueviolet)](https://kiamsiodkdf-ajjdhf2834.github.io/.github/info)
+[![Download Uphold mac](https://img.shields.io/badge/Download-Uphold_mac-blueviolet)](https://ozkansolmaz43871.github.io/.github/Uphold-Studio)
 
 ---
 
